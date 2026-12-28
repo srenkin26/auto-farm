@@ -22,7 +22,7 @@ public final class AttackTimer {
         if (elapsed < MIN_DELAY_MS) {
             return false;
         }
-        // Если следующий тик уже выйдет за 5000 мс, атакуем сейчас
+        // Если следующий тик уже выйдет за 2300 мс, атакуем сейчас
         return elapsed >= delayMs || elapsed + TICK_MS > MAX_DELAY_MS;
     }
 }
