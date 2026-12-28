@@ -2,10 +2,10 @@ package com.example.farmbot;
 
 import java.util.Random;
 
-/** Случайная пауза 2850–5000 мс. Не зависит от Minecraft. */
+/** Случайная пауза 1000–2300 мс. Не зависит от Minecraft. */
 public final class AttackTimer {
-    public static final long MIN_DELAY_MS = 2850;
-    public static final long MAX_DELAY_MS = 5000;
+    public static final long MIN_DELAY_MS = 1000;
+    public static final long MAX_DELAY_MS = 2300;
     private static final long TICK_MS = 50;
 
     private final Random random = new Random();
