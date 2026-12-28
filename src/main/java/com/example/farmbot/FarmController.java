@@ -18,7 +18,7 @@ import net.minecraft.util.hit.EntityHitResult;
 /** Вся логика фарма. Работает только в клиентском потоке, без sleep и новых потоков. */
 public final class FarmController {
     /** Шкала голода 0–20 (одна «ножка» = 2). */
-    private static final int HUNGER_THRESHOLD = 3;
+    private static final int HUNGER_THRESHOLD = 6;
     private static final int EAT_PAUSE_TICKS = 10;
 
     private final AttackTimer timer = new AttackTimer();
@@ -72,7 +72,7 @@ public final class FarmController {
         if (player != farmPlayer || client.world != farmWorld || !player.isAlive()
                 || client.interactionManager == null) {
             stop(client);
-            message(client, "[Farm] Фарм остановлен: персонаж или мир изменился");
+            message(client, "[Farm] Фарм остановлен: персонаж умер или мир изменился");
             return;
         }
         if (client.isPaused()) {
